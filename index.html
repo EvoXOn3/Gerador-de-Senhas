@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta http-equiv="X-UA-Compatible" content="ie=edge" />
+    <title>Gerador de Senhas Online</title>
+    <link rel="stylesheet" href="main.css" />
+  </head>
+  <body>
+    <section id="main-content">
+      <div class="content">
+        <div class="texts">
+          <h1>Gerador de Senhas Online</h1>
+          <p>Utilize esse gerador para criar senhas fortes e seguras.</p>
+        </div>
+
+        <div id="password-content">
+          <div id="password-field">
+            <input type="text" name="password" id="password" disabled />
+            <button>
+              <img src="/src/imgs/copy.svg" alt="" id="copy-icon" />
+            </button>
+            <button>
+              <img src="/src/imgs/refresh.svg" alt="" id="refresh-icon" />
+            </button>
+          </div>
+          <div class="strength-bar-bg">
+            <div id="strength-bar" class="strength"></div>
+          </div>
+        </div>
+
+        <div class="inputs">
+          <h3>Personalizar</h3>
+          <div class="inputs-content">
+            <div class="block">
+              <label for="password-length" id="length-text"></label>
+              <input
+                type="range"
+                name="password-length"
+                id="password-length"
+                value="16"
+                min="4"
+                max="64"
+              />
+            </div>
+            <ul class="checkboxes">
+              <li>
+                <input
+                  type="checkbox"
+                  name="maiusculas"
+                  id="uppercase-check"
+                  checked
+                />
+                <label for="maiusculas">Maiúsculas</label>
+              </li>
+              <li>
+                <input
+                  type="checkbox"
+                  name="numeros"
+                  id="number-check"
+                  checked
+                />
+                <label for="numeros">Números</label>
+              </li>
+              <li>
+                <input
+                  type="checkbox"
+                  name="simbolos"
+                  id="symbol-check"
+                  checked
+                />
+                <label for="simbolos">Símbolos</label>
+              </li>
+            </ul>
+          </div>
+        </div>
+        <button id="copy-btn">Copiar senha</button>
+      </div>
+    </section>
+
+    <script src="index.js"></script>
+  </body>
+</html>
