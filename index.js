@@ -1,4 +1,4 @@
-let passwordLength = 16;
+ let passwordLength = 16;
 let refreshIconAngle = 0;
 
 const upperCaseChars = "ABCDEFGHJKLMNPQRSTUVWXYZ";
@@ -141,29 +141,6 @@ function strengthBar(password) {
   }
 
   adjustFontSize();
-
-  console.log(
-    "Total: ",
-    passwordLength,
-    "\nMaiusculas: ",
-    uppCheck,
-    "\nNumeros: ",
-    numCheck,
-    "\nSimbolos: ",
-    symCheck,
-    "\nMedia: ",
-    media
-  );
-  console.log(
-    "%Maiusculas: ",
-    uppPorcentagem,
-    "\n%Numeros: ",
-    numPorcentagem,
-    "\n%Simbolos: ",
-    symPorcentagem
-  );
-  console.log("Força: ", passwordStrength);
-}
 
 function copy() {
   navigator.clipboard.writeText(inputEl.value);
